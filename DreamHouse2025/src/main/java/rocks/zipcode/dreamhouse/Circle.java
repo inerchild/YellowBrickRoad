@@ -8,6 +8,7 @@ import java.awt.geom.*;
  * @author  Michael Kölling and David J. Barnes
  * @version 1.0  (15 July 2000)
  */
+/** made this private to remove */
 
 public class Circle
 {
@@ -170,7 +171,7 @@ public class Circle
     /*
      * Draw the circle with current specifications on screen.
      */
-    private void draw()
+    public void draw()
     {
         if(isVisible) {
             Canvas canvas = Canvas.getCanvas();

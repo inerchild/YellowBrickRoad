@@ -8,7 +8,7 @@ import java.awt.*;
  * @author  Michael Kölling and David J. Barnes
  * @version 1.0  (15 July 2000)
  */
-
+/** made private to remove */
 public class Triangle
 {
     private int height;

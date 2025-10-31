@@ -13,10 +13,27 @@ package rocks.zipcode.dreamhouse;
  */
 public class Picture
 {
-    private Square wall;
-    private Square window;
-    private Triangle roof;
+    private Square wall1;
+    private Square window1;
+    //private Triangle roof;
     private Circle sun;
+
+
+    private Square wall2;
+    private Square window2;
+    //private Triangle roof;
+    //private Circle sun;
+
+
+    private Square wall3;
+    private Square window3;
+    //private Triangle roof;
+    //private Circle sun;
+
+
+    private Rectangle wall;
+    
+
 
     /**
      * Constructor for objects of class Picture
@@ -30,23 +47,51 @@ public class Picture
      * Draw this picture.
      */
     public void draw()
+
+
+    
     {
-        wall = new Square();
-        wall.moveVertical(80);
-        wall.changeSize(100);
-        wall.makeVisible();
+        wall1 = new Square();
+        wall1.moveVertical(80);
+        wall1.changeSize(100);
+        wall1.makeVisible();
 
-        window = new Square();
-        window.changeColor("black");
-        window.moveHorizontal(20);
-        window.moveVertical(100);
-        window.makeVisible();
+        window1 = new Square();
+        window1.changeColor("white");
+        window1.moveHorizontal(20);
+        window1.moveVertical(100);
+        window1.makeVisible();
 
-        roof = new Triangle();
-        roof.changeSize(50, 140);
-        roof.moveHorizontal(60);
-        roof.moveVertical(70);
-        roof.makeVisible();
+
+        wall2 = new Square();
+        wall2.moveVertical(80);
+        wall2.moveHorizontal(100);
+        wall2.changeSize(100);
+        wall2.makeVisible();
+
+        window2 = new Square();
+        window2.changeColor("white");
+        window2.moveHorizontal(120);
+        window2.moveVertical(100);
+        window2.makeVisible();
+
+
+        wall3 = new Square();
+        wall3.moveVertical(80);
+        wall3.changeSize(100);
+        wall3.makeVisible();
+        
+        window3 = new Square();
+        window3.changeColor("white");
+        window3.moveHorizontal(20);
+        window3.moveVertical(100);
+        window3.makeVisible();
+        
+        //roof = new Triangle();
+        //roof.changeSize(50, 140);
+        //roof.moveHorizontal(60);
+        //roof.moveVertical(70);
+        //roof.makeVisible();
 
         sun = new Circle();
         sun.changeColor("yellow");
@@ -61,12 +106,12 @@ public class Picture
      */
     public void setBlackAndWhite()
     {
-        if(wall != null)   // only if it's painted already...
+        if(wall1 != null)   // only if it's painted already...
         {
-            wall.changeColor("black");
-            window.changeColor("white");
-            roof.changeColor("black");
-            sun.changeColor("black");
+            wall1.changeColor("black");
+            window1.changeColor("white");
+            //roof.changeColor("black");
+            //sun.changeColor("black");
         }
     }
 
@@ -75,12 +120,12 @@ public class Picture
      */
     public void setColor()
     {
-        if(wall != null)   // only if it's painted already...
+        if(wall1 != null)   // only if it's painted already...
         {
-            wall.changeColor("red");
-            window.changeColor("black");
-            roof.changeColor("green");
-            sun.changeColor("yellow");
+            wall1.changeColor("red");
+            window1.changeColor("black");
+            //roof.changeColor("green");
+            //sun.changeColor("yellow");
         }
     }
 
